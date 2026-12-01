@@ -1,0 +1,53 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Static libraries
+*.la
+*.a
+*.lib
+
+# Shared libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+*.elf
+*.bin
+*.uf2
+
+# Build directories
+build/
+Build/
+bin/
+obj/
+
+# IDE - VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IDE - Cursor (if specific configs are created)
+.cursor/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Toolchain / Python (if using SCons or CMake scripts)
+__pycache__/
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
